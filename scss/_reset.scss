@@ -2,4 +2,24 @@
     margin:0;
     padding: 0;
     box-sizing: border-box;
+    -webkit-font-smoothing:antiliased;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+button{
+    cursor: pointer;
+    background-color: transparent;
+    border:none;
+}
+
+ul{
+    list-style: none;
+}
+
+html{
+    font-size: 62.5%;
 }
