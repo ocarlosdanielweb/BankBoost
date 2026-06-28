@@ -1,0 +1,78 @@
+.btn{
+    border-radius: 10rem;
+    padding: 1.6rem 2.4rem;
+    font-size: 1.6rem;
+    font-weight: 600;
+    transition: all .3s ease-in-out;
+    line-height: 100%;
+    &.primary{
+        color: var(--orange);
+        background-color: var(--yellow);
+    }
+    &.secondary{
+        border:solid 1px var(--white);
+        padding: 1.2rem 2.4rem;
+        color: var(--white);
+    }
+    &.sm{
+        padding: 1.6rem 3.2rem;
+    }
+    &:hover{
+        translate:0 -4px;
+        filter: brightness(.9);
+    }
+}
+
+.image-box{
+    display: flex;
+    gap: 2.4rem;
+    justify-content: center;
+    padding-bottom: 3.2rem;
+    border-bottom: solid 1px var(--gray-200);
+    & .content{
+        display: flex;
+        flex-direction: column;
+        gap: 0.2rem;
+        & h6{
+            font-size: 2.4rem;
+            color: var(--gray-800);
+        }
+        & p{
+            color: var(--gray-600);
+        }
+    }
+}
+
+.depoimento{
+    padding: 3.6rem 3.2rem 2.4rem 3.2rem;
+    background-color: var(--gray-100);
+    border-radius: 0.8rem;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    max-width: 38.4rem;
+    & .depoimento-titulo{
+        display: flex;
+        justify-content: space-between;
+        gap:2rem;
+        & span{
+            color: var(--gray-800);
+            font-size: 1.8rem;
+            font-weight: 600;
+        }
+    }
+    & p{
+        color: var(--gray-600);
+    }
+}
+
+.icon-list{
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    color: var(--white);
+    & .depoimento-content{
+        font-size: 1.6rem;
+        font-weight: 400;
+    }
+}

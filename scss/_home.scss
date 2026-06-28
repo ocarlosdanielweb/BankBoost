@@ -1,0 +1,36 @@
+.s-hero {
+    background: linear-gradient(114deg, #1A0078 -25.6%, #6F47FF 121.77%);
+    padding: 9.6rem 0;
+    & .container {
+        display: flex;
+        gap: 3.2rem;
+        align-items:flex-end;
+        & .hero-content{
+            display: flex;
+            gap: 6.4rem;
+            flex-direction: column;
+            max-width: 66.1rem;
+            & .texts{
+                display: flex;
+                flex-direction: column;
+                gap: 3.2rem;
+                align-items: start;
+                & .tagline{
+                    font-size: 2.4rem;
+                    font-family: 'Poppins',sans-serif;
+                    color: rgba($color: #fff, $alpha: 0.56);
+                    font-weight: 600;
+                    letter-spacing: -0.5px;
+                }
+            }
+        }
+        & .hero-img{
+            margin-right:-86px;
+        }
+        & .icon-list-item{
+            display: flex;
+            gap: 6.2rem;
+        }
+    }
+
+}

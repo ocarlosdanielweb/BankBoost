@@ -2,7 +2,10 @@
     margin:0;
     padding: 0;
     box-sizing: border-box;
-    -webkit-font-smoothing:antiliased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-family: 'Inter',sans-serif;
 }
 
 img{
@@ -22,4 +25,6 @@ ul{
 
 html{
     font-size: 62.5%;
+    background-color: var(--purple-10);
+    color: var(--white);
 }
