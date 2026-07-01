@@ -1,33 +1,64 @@
 .s-hero {
     background: linear-gradient(114deg, #1A0078 -25.6%, #6F47FF 121.77%);
-    padding: 9.6rem 0;
+    padding: 18rem 0 9.6rem 0;
+
     & .container {
         display: flex;
         gap: 3.2rem;
-        align-items:flex-end;
-        & .hero-content{
+        align-items: flex-start;
+
+        & .hero-content {
             display: flex;
             gap: 6.4rem;
             flex-direction: column;
             max-width: 66.1rem;
-            & .texts{
+
+            & .texts {
                 display: flex;
                 flex-direction: column;
                 gap: 3.2rem;
                 align-items: start;
-                & .tagline{
+
+                & .tagline {
                     font-size: 2.4rem;
-                    font-family: 'Poppins',sans-serif;
+                    font-family: 'Poppins', sans-serif;
                     color: rgba($color: #fff, $alpha: 0.56);
                     font-weight: 600;
                     letter-spacing: -0.5px;
                 }
             }
         }
-        & .hero-img{
-            margin-right:-86px;
+
+        & .hero-img {
+            margin-right: -96px;
+            width: 60.8rem;
+            & h2 {
+                flex: 1;
+                text-align: center;
+                color: rgba($color: #fff, $alpha: .48);
+                letter-spacing: -2px;
+                margin-bottom: 6.4rem;
+            }
+            .cards{
+                height: 44.2rem;
+                position: relative;
+                width: 100%;
+                & .card-one{
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    z-index: 2;
+                }
+                & .card-two{
+                    position: absolute;
+                    right: 0;
+                    bottom: 0;
+                }
+            }
+            
         }
-        & .icon-list-item{
+
+        & .icon-list-item {
             display: flex;
             gap: 6.2rem;
         }

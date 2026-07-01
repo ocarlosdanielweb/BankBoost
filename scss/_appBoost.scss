@@ -1,0 +1,108 @@
+.appBoost {
+    background-color: var(--white);
+    padding: 11.2rem 0;
+
+    & .container {
+        display: flex;
+        gap: 14.6rem;
+        align-items: flex-start;
+
+        & .left {
+            max-width: 27rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2.8rem;
+            & .social{
+                display: flex;
+                flex-direction: column;
+                gap: 2.4rem;
+                position: relative;
+                align-items: center;
+                
+                h6{
+                    color: var(--gray-800);
+                    text-align: center;
+                    line-height: 150%;
+                    letter-spacing: -0.5px;
+                }
+                p{
+                    color: var(--gray-600);
+                    text-align: center;
+                    line-height: 150%;
+                }
+                &  .buttons{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1.6rem;
+                }
+            }
+        }
+
+        & .right {
+            display: flex;
+            flex-direction: column;
+            gap: 12.8rem;
+            & .conteudo {
+                display: flex;
+                flex-direction: column;
+                gap: 6.4rem;
+                h3 {
+                    color: var(--gray-800);
+                    letter-spacing: -1px;
+                    font-weight: 600;
+                    max-width: 46.3rem;
+                }
+
+                .texts {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 4rem;
+                }
+
+                .link {
+                    color: #0073CE;
+                }
+            }
+            & .boost{
+                border-radius: 10px;
+                width: 80rem;
+                background: linear-gradient(114deg, #1A0078 -25.6%, #6F47FF 121.77%);
+                padding: 7.2rem;
+                display: flex;
+                gap: 16px;
+                & .box{
+                    width: 38rem;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 3.2rem;
+                    & .texts{
+                        display: flex;
+                        flex-direction: column;
+                        gap: 0.8rem;
+                        & h3{
+                            letter-spacing: -2px;
+                        }
+                        h4{
+                            letter-spacing: -1px;
+                            line-height: 120%;
+                            font-weight: 500;
+                        }
+                        p{
+                            font-size: 16px;
+                            max-width: 340px;
+                            line-height: 150%;
+                            color: var(--gray-200);
+                        }
+                    }
+                    & .buttons{
+                        display: flex;
+                        gap: 1.6rem;
+                    }
+                }
+                img{
+                    margin-right: -96px;
+                }
+            }
+        }
+    }
+}
